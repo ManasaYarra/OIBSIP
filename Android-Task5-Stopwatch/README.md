@@ -30,6 +30,3 @@ Stopped (Stop disabled, Start active):
 
 ![Stopped](Screenshots/stopped.png)
 
-After Reset:
-
-![Reset](Screenshots/reset.png)
